@@ -1,18 +1,17 @@
-import 'package:flutter/material.dart';
-import 'package:get/get.dart';
-import 'package:pharm_books/consts/themes_const.dart';
+import 'package:get_x_master/get_x_master.dart';
 import 'package:pharm_books/controllers/auth_controller.dart';
 import 'package:pharm_books/controllers/navigation_controller.dart';
 import 'package:pharm_books/controllers/themes_controller.dart';
+import 'package:pharm_books/core/shared/themes_const.dart';
 import 'package:pharm_books/pages/homepage.dart';
-import 'package:pharm_books/services/database_service.dart';
+import 'package:pharm_books/data/database/database.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();
+  AppDatabase();
   Get.put(ThemesController());
   Get.put(NavigationController());
   Get.put(AuthController());
-  DatabaseService().init();
   runApp(const MyApp());
 }
 

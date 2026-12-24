@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class ColorConst {
   static Color get primary => const Color(0xFF66BB6A);

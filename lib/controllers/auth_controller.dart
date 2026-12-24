@@ -1,6 +1,6 @@
-import 'package:get/state_manager.dart';
+import 'package:get_x_master/get_x_master.dart';
 
-class AuthController extends GetxController {
+class AuthController extends GetXController {
   RxBool isLoggedIn = false.obs;
   RxBool isObscure = false.obs;
 

@@ -1,7 +1,6 @@
-import 'package:flutter/material.dart';
-import 'package:get/get.dart';
+import 'package:get_x_master/get_x_master.dart';
 
-class ThemesController extends GetxController {
+class ThemesController extends GetXController {
   Rx<ThemeMode> themeMode = ThemeMode.light.obs;
 
   void toggleTheme() {

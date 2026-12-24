@@ -1,10 +1,7 @@
-import 'package:flutter/material.dart';
-import 'package:get/get.dart';
-import 'package:get/get_utils/src/extensions/string_extensions.dart';
+import 'package:get_x_master/get_x_master.dart';
 import 'package:pharm_books/controllers/auth_controller.dart';
-import 'package:pharm_books/utils/responsive.dart';
+import 'package:pharm_books/core/utils/responsive.dart';
 import 'package:pharm_books/widgets/buttons.dart';
-import 'package:pharm_books/widgets/drawer_widget.dart';
 import 'package:pharm_books/widgets/text_input.dart';
 
 import '../consts/color_const.dart';

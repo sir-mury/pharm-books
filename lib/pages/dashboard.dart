@@ -1,10 +1,9 @@
-import 'package:flutter/material.dart';
-import 'package:flutter/services.dart';
-import 'package:get/get.dart';
+import 'package:material_ui/material_ui.dart';
+import 'package:get_x_master/get_x_master.dart';
 import 'package:pharm_books/consts/color_const.dart';
 import 'package:pharm_books/widgets/buttons.dart';
 import 'package:pharm_books/widgets/info_cards.dart';
-import 'package:pharm_books/widgets/text_input.dart';
+
 
 class Dashboard extends StatelessWidget {
   const Dashboard({super.key});

@@ -1,6 +1,5 @@
-import 'package:material_ui/material_ui.dart';
-import 'package:get/get.dart';
 import 'package:pharm_books/consts/color_const.dart';
+import 'package:get_x_master/get_x_master.dart';
 import 'package:pharm_books/controllers/navigation_controller.dart';
 import 'package:pharm_books/controllers/themes_controller.dart';
 import 'package:pharm_books/widgets/buttons.dart';

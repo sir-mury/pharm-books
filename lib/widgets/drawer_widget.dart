@@ -1,8 +1,6 @@
 import 'package:change_case/change_case.dart';
-import 'package:flutter/material.dart';
-import 'package:get/get.dart';
+import 'package:get_x_master/get_x_master.dart';
 import 'package:pharm_books/consts/color_const.dart';
-import 'package:pharm_books/consts/themes_const.dart';
 import 'package:pharm_books/controllers/navigation_controller.dart';
 import 'package:pharm_books/controllers/themes_controller.dart';
 import 'package:pharm_books/pages/dashboard.dart';
@@ -14,7 +12,7 @@ import 'package:pharm_books/pages/pos.dart';
 import 'package:pharm_books/pages/purchasing.dart';
 import 'package:pharm_books/pages/reports.dart';
 import 'package:pharm_books/pages/settings.dart';
-import 'package:pharm_books/utils/responsive.dart';
+import 'package:pharm_books/core/utils/responsive.dart';
 import 'package:pharm_books/widgets/buttons.dart';
 
 class DrawerWidget extends StatelessWidget {
@@ -99,19 +97,6 @@ class DrawerWidget extends StatelessWidget {
     required List<Widget> drawerPages,
     required List<IconData> drawerIcons,
   }) {
-    bool checkItem(int index, List items) {
-      bool val = false;
-      for (var item in items) {
-        if (item == items[index]) {
-          val = true;
-        } else {
-          val = false;
-        }
-      }
-      print(val);
-      return val;
-    }
-
     return Material(
       type: MaterialType.transparency,
       child: Obx(

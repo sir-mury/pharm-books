@@ -1,8 +1,8 @@
-import 'package:flutter/material.dart';
-import 'package:get/get.dart';
+import 'package:get_x_master/get_x_master.dart';
+import 'package:pharm_books/core/shared/logger.dart';
 import 'package:pharm_books/pages/dashboard.dart';
 
-class NavigationController extends GetxController {
+class NavigationController extends GetXController {
   Rx<Widget> currentPage = Rx<Widget>(Dashboard());
   Rx<Widget> previousPage = Rx<Widget>(Container());
   RxInt selected = 0.obs;
@@ -11,7 +11,7 @@ class NavigationController extends GetxController {
   void setCurrentPage(Widget page) {
     previousPage.value = currentPage.value;
     currentPage.value = page;
-    print("current page set to ${currentPage.value}");
+    AppLogger.debug("current page set to ${currentPage.value}");
     // selected.value = 0;
   }
 

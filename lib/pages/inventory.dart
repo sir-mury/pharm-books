@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class InventoryPage extends StatelessWidget {
   const InventoryPage({super.key});
